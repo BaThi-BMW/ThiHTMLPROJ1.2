@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Hướng Dẫn Cấu Hình HTML Head Chuẩn</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Cẩm Nang Cấu Hình HTML Head Checklist</h1>
+    <p>Hướng dẫn từng bước thiết lập phần &lt;head&gt; chuẩn chỉnh cho dự án Web tĩnh.</p>
+  </header>
+
+  <main>
+    
+    <section class="checklist-section">
+      <h2>1. Cấu hình cơ bản & Siêu dữ liệu (Meta tags)</h2>
+      <ul>
+        <li>
+          <strong>Charset (Bảng mã):</strong> Sử dụng <code>&lt;meta charset="UTF-8"&gt;</code> đặt ngay đầu thẻ head để tránh lỗi hiển thị font chữ tiếng Việt.
+        </li>
+        <li>
+          <strong>Viewport (Trực quan):</strong> Sử dụng <code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code> để trang web tự động co giãn phù hợp với màn hình điện thoại, máy tính bảng.
+        </li>
+        <li>
+          <strong>Title (Tiêu đề):</strong> Thẻ <code>&lt;title&gt;</code> định nghĩa tên hiển thị trên tab của trình duyệt, cần viết rõ ràng, đúng ngữ cảnh của trang.
+        </li>
+      </ul>
+    </section>
+
+    <section class="checklist-section">
+      <h2>2. Liên kết tệp tài nguyên ngoài (CSS & JS)</h2>
+      <ul>
+        <li>
+          <strong>Nhúng CSS:</strong> Sử dụng thẻ <code>&lt;link rel="stylesheet" href="css/style.css"&gt;</code> đặt trong thẻ <code>&lt;head&gt;</code> để tải giao diện sớm nhất có thể.
+        </li>
+        <li>
+          <strong>Nhúng JavaScript:</strong> Nên sử dụng thẻ <code>&lt;script src="js/script.js"&gt;&lt;/script&gt;</code> đặt ở <strong>sát cuối thẻ body</strong> nhằm ưu tiên tải giao diện HTML trước, giúp tối ưu tốc độ tải trang.
+        </li>
+      </ul>
+    </section>
+
+    <section class="checklist-section">
+      <h2>3. Quy tắc trình bày mã nguồn (Clean Code)</h2>
+      <ul>
+        <li>
+          <strong>Bình luận (Comments):</strong> Sử dụng cú pháp <code>&lt;!-- Nội dung ghi chú --&gt;</code> để giải thích các phân vùng hoặc đoạn code phức tạp cho người đọc mã (trình duyệt sẽ bỏ qua không hiển thị).
+        </li>
+        <li>
+          <strong>Thụt lề (Indentation):</strong> Luôn lùi vào một mức (2 hoặc 4 khoảng trắng) đối với các thẻ con nằm bên trong thẻ cha để thấy rõ cấu trúc phân cấp, giúp dễ bảo trì và sửa lỗi.
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Dự án Mini-project 2 - Thực hiện bởi Học viên Trương Bá Thi</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
